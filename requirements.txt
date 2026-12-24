@@ -1,0 +1,12 @@
+torch
+numpy
+tiktoken
+tensorflow
+requests
+tqdm
+matplotlib
+pandas
+scikit-learn
+google-genai
+jupyter
+pytest

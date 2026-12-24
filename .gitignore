@@ -1,0 +1,36 @@
+# Downloaded models and training checkpoints
+models/
+checkpoints/
+*.pth
+
+# Downloaded datasets
+data/sms_spam_collection/
+data/*.zip
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Local Jupyter and Anaconda files
+.virtual_documents/
+anaconda_projects/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.coverage
+htmlcov/
+.tox/
+
+# OS files
+.DS_Store
+Thumbs.db
