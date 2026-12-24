@@ -1,6 +1,6 @@
 # GPT-2 from Scratch: Architecture, Pretraining & Fine-Tuning in PyTorch
 
-An end-to-end implementation of a GPT-2-style language model in PyTorch, covering transformer architecture, pretraining, pretrained weight loading, and downstream fine-tuning.
+An end-to-end implementation of a GPT-2-style language model in PyTorch, covering transformer architecture, pretraining, pretrained weight loading, and downstream fine-tuning. Core implementations are organized as reusable modules in `src/gpt/`, while eight notebooks demonstrate their usage through experiments and evaluation.
 
 ## Workflow
 
@@ -25,6 +25,7 @@ flowchart TD
 ## Results
 
 All training ran on an NVIDIA GeForce RTX 3050 Laptop GPU. Each result comes from a single run with seed 123.
+All experimental results, including evaluation metrics, plots, generated responses, and sample outputs, are available in the [`results/`](results/) directory.
 
 ### Spam classification (GPT-2 124M)
 
@@ -70,18 +71,18 @@ The model is also trained from random weights on one short story, to show how pr
 |---|---|
 | [01](notebooks/01Prepare_Pretraining_Data.ipynb) | Preparing text data |
 | [02](notebooks/02Multi_Head_Attention.ipynb) | Causal multi-head attention |
-| [03](notebooks/03_GPT_Model_Architecture.ipynb) | GPT model architecture |
+| [03](notebooks/03GPT_Model_Architecture.ipynb) | GPT model architecture |
 | [04](notebooks/04Unsupervised_Pretraining.ipynb) | Pretraining from scratch |
 | [05](notebooks/05Loading_Pretrained_GPT2_Weights.ipynb) | Loading GPT-2 weights |
 | [06](notebooks/06Fine_Tuning_For_Classification.ipynb) | Spam classification |
-| [07](notebooks/07_instruction_fine_tuning.ipynb) | Instruction fine-tuning |
+| [07](notebooks/07instruction_fine_tuning.ipynb) | Instruction fine-tuning |
 | [08](notebooks/08LLM_as_a_judge.ipynb) | LLM as a judge |
 
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/<shubhamnagane2205-stack>/<GPT-2-from-Scratch-Architecture-Pretraining-Fine-Tuning-in-PyTorch>.git
+cd <GPT-2-from-Scratch-Architecture-Pretraining-Fine-Tuning-in-PyTorch>
 pip install -e .
 pytest
 jupyter lab
